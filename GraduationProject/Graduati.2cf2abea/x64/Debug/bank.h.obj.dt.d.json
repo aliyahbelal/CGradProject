@@ -1,0 +1,12 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "c:\\users\\c2d\\onedrive - culture and science city\\new folder\\onedrive - culture and science city\\desktop\\c\\graduationproject\\bank.h",
+        "ProvidedModule": "",
+        "Includes": [
+            "c:\\users\\c2d\\onedrive - culture and science city\\new folder\\onedrive - culture and science city\\desktop\\c\\graduationproject\\config.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}

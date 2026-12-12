@@ -1,0 +1,14 @@
+{
+    "version": 1,
+    "revision": 0,
+    "rules": [
+        {
+            "primary-output": "Graduati.2cf2abea\\x64\\Debug\\bank.obj",
+            "outputs": [
+                "Graduati.2cf2abea\\x64\\Debug\\bank.h.obj.dt.module.json",
+                "Graduati.2cf2abea\\x64\\Debug\\bank.h.obj.dt.d.json"
+            ],
+            "requires": []
+        }
+    ]
+}
